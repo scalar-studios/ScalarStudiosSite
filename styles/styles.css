@@ -152,6 +152,12 @@ h2 {
     clear: both; /* ensure it sits below floated nav items */
 }
 
+/* text-align above overrides <center>'s native block centering, so restore it for width-limited children */
+.general center > div {
+    margin-left: auto;
+    margin-right: auto;
+}
+
 .general h1,
 .general h2,
 .general h3,
